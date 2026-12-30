@@ -1,0 +1,11 @@
+test_silence_refused (test_master.MasterTests.test_silence_refused) ... ok
+test_tone_export_and_original_preserved (test_master.MasterTests.test_tone_export_and_original_preserved) ... ok
+test_aligned_test_tones (test_master.StemTests.test_aligned_test_tones) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.007s
+
+OK
+
+Exit code: 0
+Environment: Python 3.12 and FFmpeg on Linux. Test signals only; no real recording, subjective listening test, or live stem separation.
